@@ -68,7 +68,7 @@ SELECT
         ELSE jp.job_location
     END AS job_location,
     jp.job_schedule_type,
-    CONCAT('$', jp.salary_year_avg) AS avg_salary
+    CONCAT('$', jp.salary_year_avg) AS avg_salary -- Mere Mortals
 FROM job_postings_fact AS jp
 LEFT JOIN 
     company_dim AS cd ON jp.company_id = cd.company_id
@@ -76,6 +76,8 @@ WHERE
     jp.job_title_short = 'Data Engineer'
     AND
     jp.salary_year_avg IS NOT NULL
+--    AND 
+--    jp.job_location = 'Anywhere' -- Focuses on remote jobs only
     AND
     jp.job_location IS NOT NULL
 ORDER BY
