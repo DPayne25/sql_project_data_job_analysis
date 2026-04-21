@@ -63,6 +63,7 @@ LIMIT 10;
 SELECT
     cd.name AS company_name,
     jp.job_title_short,
+    jp.job_id,
     CASE  
         WHEN jp.job_location = 'Anywhere' THEN 'Remote' -- NULL in job_location does not imply 'Remote' 
         ELSE jp.job_location
