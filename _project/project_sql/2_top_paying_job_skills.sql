@@ -44,6 +44,8 @@ WHERE
 
 -- ===================================================================================
 
+-- Guided solution
+
 /*
 Question: What skills are required for the top_paying data analyst roles?
 - Use the top 10 highest-paying Data Analyst jobs from first query
