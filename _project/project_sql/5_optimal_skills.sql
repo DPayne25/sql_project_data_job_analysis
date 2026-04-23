@@ -24,8 +24,8 @@ GROUP BY
     sd.skills
 ORDER BY
     job_count DESC,
-    avg_salary DESC
-LIMIT 10;
+    avg_salary DESC -- becomes irrelevant without CTE. Just orders by job_count.
+LIMIT 25;
 
 -- ===================================================================================
 
@@ -63,8 +63,7 @@ WITH skills_demand AS (
         job_title_short = 'Data Engineer'
         AND
         salary_year_avg IS NOT NULL
-        AND
-        job_work_from_home = TRUE
+        -- AND job_work_from_home = TRUE
     GROUP BY
         sjd.skill_id
 )
