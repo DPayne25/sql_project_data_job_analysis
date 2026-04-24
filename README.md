@@ -62,6 +62,8 @@ ORDER BY
 LIMIT 10;
 ```
 
+![PQ1_Chart](./_project/project_sql/exports/PQ1_Charts.png)
+
 ---
 
 ### 2. What skills are required for these top-paying jobs?
@@ -100,9 +102,8 @@ INNER JOIN skills_dim ON skills_job_dim.skill_id = skills_dim.skill_id
 ORDER BY
     salary_year_avg DESC;
 ```
+
 ![PQ2_Chart](./_project/project_sql/exports/PQ2_chart.png)
-
-
 
 ---
 
@@ -125,7 +126,7 @@ ORDER BY demand_count DESC
 LIMIT 5;
 ```
 
-![PQ3_Chart](./_project/project_sql/exports/PQ3_charts.png)
+![PQ3_Chart](./_project/project_sql/exports/PQ3_Charts.png)
 
 ---
 
@@ -151,7 +152,7 @@ ORDER BY avg_salary DESC
 LIMIT 25;
 ```
 
-![PQ4_Chart](./_project/project_sql/exports/PQ4_charts.png)
+![PQ4_Chart](./_project/project_sql/exports/exports/PQ4_Charts.png)
 
 ---
 
@@ -204,7 +205,7 @@ ORDER BY
 LIMIT 25;
 ```
 
-![PQ5_Chart](./_project/project_sql/exports/PQ5_charts.png)
+![PQ5_Chart](./_project/project_sql/exports/PQ5_Charts.png)
 
 # What I Learned
 
