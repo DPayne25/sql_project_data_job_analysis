@@ -2,10 +2,10 @@
 
 This project is a structured SQL analysis of real-world job posting data, built by following Luke Barousse's course [SQL for Data Analytics - Learn SQL in 4 Hours](https://www.youtube.com/watch?v=7mz73uXD9DA). The dataset covers job listings across the data industry, with a focus here on Data Engineer roles.
 
-The five queries in this project answer practical questions: 
-1. What are the top-paying roles? 
-2. What skills are required for these top-paying jobs? 
-3. What skills are most in demand? 
+The five queries in this project answer practical questions:
+1. What are the top-paying roles?
+2. What skills are required for these top-paying jobs?
+3. What skills are most in demand?
 4. Which skills are associated with higher salaries?
 5. What are the most optimal skills to learn?
 
@@ -27,7 +27,7 @@ This project serves as a demonstration of core SQL competency, including joins, 
 
 **sqliteviz** — used to visualize query output exported from PostgreSQL, producing charts from the result sets.
 
-**Claude Code**
+**Claude Code** - used for chart visualization and conclusion writing.
 
 # The Analysis
 
