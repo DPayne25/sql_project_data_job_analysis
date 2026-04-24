@@ -30,7 +30,7 @@ LIMIT 10;
 -- Guided solution
 
 /*
-Question: WHAT are the most in-demand skillls for data analysts?
+Question: WHAT are the most in-demand skills for data analysts?
 - Join job postings to inner join table similar to query 2
 - Identify the top 5 in-demand skills for a data analyst.
 - Focus on all job postings.
