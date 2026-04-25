@@ -11,7 +11,19 @@ The five queries in this project answer practical questions:
 
 Find queries here: [project_sql_folder](./project_sql)
 
+![sql_job_analysis](./_project/project_sql/exports/sql_job_analysis.gif)
+
 This project serves as a demonstration of core SQL competency, including joins, aggregations, CTEs, and subqueries applied to a realistic dataset.
+
+```mermaid
+flowchart LR
+    A[📁 Raw CSV Files Job Postings Dataset] -->|copy via PSQL| B[(PostgreSQL Database)]
+    B --> C[Schema]
+    C --> D[SQL Analysis]
+    D --> E[Exported Result Sets]
+    E -->|Claude Code| F[📊 Charts & Visuals]
+    F --> G[📄 GitHub README]
+```
 
 # Tools I Used
 
