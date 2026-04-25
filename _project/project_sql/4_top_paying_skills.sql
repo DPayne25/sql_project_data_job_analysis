@@ -1,5 +1,5 @@
 /*
-Quesition: What are the top skills based aon salary for my role?
+Question: What are the top skills based aon salary for my role?
 */
 
 -- My Initial Solution
